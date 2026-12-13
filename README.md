@@ -42,3 +42,13 @@ https://bioskillzacademy.com/
 
 
 
+
+
+\## Course Completion
+
+
+
+I have completed all eight tasks of the BioSkillz CodeStart - Python Foundations course.
+
+
+
