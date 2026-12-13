@@ -129,10 +129,19 @@ repo_link = "https://github.com/rabbiaammer/bioskills_codestart_batch_01"
 # with git (not only uploaded on the website).
 # List the file names you can see on your GitHub repo page.
 
-t1_files_in_repo = [
-    # "ali_raza_task_01.py",
-]
 
+# Task 1: Push everything
+
+t1_files_in_repo = [
+    "rabia_ammer_task_01.py",
+    "rabia_ammer_task_02.py",
+    "rabia_ammer_task_03.py",
+    "rabia_ammer_task_04.py",
+    "rabia_ammer_task_05.py",
+    "rabia_ammer_task_06.py",
+    "rabiaammer_task_07.py",
+    "rabiaammer_task_08.py"
+]
 
 # ------------------------------------------------------------
 # Task 2: README.md
@@ -145,7 +154,7 @@ t1_files_in_repo = [
 # Commit and push it, then check that GitHub shows it under
 # your files. Paste the FIRST line of your README here.
 
-t2_readme_title = ""
+t2_readme_title = "# BioSkillz CodeStart - Python Foundations"
 
 
 # ------------------------------------------------------------
@@ -156,9 +165,14 @@ t2_readme_title = ""
 #     git log --oneline
 # and paste the output between the triple quotes.
 
-t3_git_log = """
 
+t3_git_log = """
+ab07461 Update course README
+b31513e Add task_07 and task_08
+c67aeb9 week_04_tasks
+0b130dc week_03_tasks
 """
+
 
 
 # ------------------------------------------------------------
@@ -169,9 +183,14 @@ t3_git_log = """
 #     .venv/
 # Commit and push it. Paste its contents here.
 
-t4_gitignore = """
 
+# Task 4: .gitignore
+
+t4_gitignore = """
+__pycache__/
+.venv/
 """
+
 
 
 # ------------------------------------------------------------
@@ -185,8 +204,19 @@ t4_gitignore = """
 # 4. Check the change on GitHub.
 # Write the exact commands you used, one per line.
 
-t5_commands = """
 
+
+# Task 5: Clone test
+
+t5_commands = """
+cd /d "%USERPROFILE%\\Desktop"
+git clone https://github.com/rabbiaammer/bioskills_codestart_batch_01.git codestart-clone-test
+cd codestart-clone-test
+notepad README.md
+git status
+git add README.md
+git commit -m "Update README after clone test"
+git push origin main
 """
 
 
@@ -205,3 +235,6 @@ for label, value in answers.items():
     status = "done" if value else "MISSING"
     print(f"{label:<18} {status}")
 print("Task files listed:", len(t1_files_in_repo), "of 8")
+
+
+
